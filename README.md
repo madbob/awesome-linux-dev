@@ -90,6 +90,7 @@ Initial contents and hierarchy inspired by the [Awesome Mac list](https://github
 * [Glances](https://github.com/nicolargo/glances) - Glances is a cross-platform curses-based system monitoring tool.
 * [LNav](http://lnav.org) - Log file navigator.
 * [Baobab](https://wiki.gnome.org/Apps/Baobab) - Graphical application to analyse disk usage.
+* [systemd Service File Generator](https://coldwa.st/systemd-service-generator) - Browser-based form that writes a .service unit (Type, Restart, sandboxing, start rate limit) and flags the settings that make a unit fail on first start.
 
 ## Design and Graphics
 

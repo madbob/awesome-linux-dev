@@ -21,7 +21,7 @@ Initial contents and hierarchy inspired by the [Awesome Mac list](https://github
 - [File Management](#file-management)
 - [Virtual Machines](#virtual-machines)
 - [Translation Tools](#translation-tools)
-- [Frameworks for Hybrid Apps](#hybrid-apps)
+- [Frameworks for Hybrid Apps](#frameworks-for-hybrid-apps)
 
 ## Editors and IDE
 

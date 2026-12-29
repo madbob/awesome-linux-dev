@@ -114,6 +114,7 @@ Initial contents and hierarchy inspired by the [Awesome Mac list](https://github
 * [Freeplane](http://freeplane.sourceforge.net/) - Free mind mapping and knowledge management software.
 * [ShellShape](http://gfxmonk.net/shellshape/) - Gnome extension for tiling windows.
 * [KeePassX](https://www.keepassx.org) - A light-weight and open-source password management app.
+* [Alook](https://alook.ai) - Open-source (Apache-2.0) cross-platform team chat workspace for Linux, macOS, and Windows that optionally connects local AI coding agents into shared channels ([GitHub](https://github.com/alookai/alook)).
 
 ## File Management
 

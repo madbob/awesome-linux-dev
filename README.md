@@ -50,6 +50,7 @@ Initial contents and hierarchy inspired by the [Awesome Mac list](https://github
 * [Git](https://git-scm.com/) - The Version Control Tool.
 * [Git Cola](https://git-cola.github.io/) - A sleek and powerful graphical Git client.
 * [Gitg](https://wiki.gnome.org/Apps/Gitg/) - The GNOME GUI client to view git repositories.
+* [ZeroGraph](https://github.com/Liebreich-Software/zerograph) - Offline, zero-telemetry Git commit graph (free for private repos), inline blame, and `%G?` SSH/GPG signed-commit SARIF CLI/VS Code extension (free core; optional paid Pro/Team/Org tiers).
 * [Koala](http://koala-app.com) - A GUI application for Less, Sass, Compass and CoffeeScript compilation.
 * [Meld](http://meldmerge.org/) - An application to visually compare and merge files.
 * [TeXstudio](http://www.texstudio.org) - An integrated writing environment for creating LaTeX documents.
